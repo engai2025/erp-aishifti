@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "bash -c 'source ~/.nvm/nvm.sh 2>/dev/null || true; cd /home/abdi/test1 && export NEXT_TELEMETRY_DISABLED=1 && PORT=${PORT:-3001} && node node_modules/next/dist/bin/next dev -p $PORT'",
+    "dev": "bash -c 'source ~/.nvm/nvm.sh 2>/dev/null || true; export NEXT_TELEMETRY_DISABLED=1 && PORT=${PORT:-3001} && node node_modules/next/dist/bin/next dev -p $PORT'",
     "dev:simple": "bash run-dev-simple.sh",
     "dev:direct": "NEXT_TELEMETRY_DISABLED=1 next dev -p 3001",
     "dev:3000": "PORT=3000 bash run-dev-simple.sh",

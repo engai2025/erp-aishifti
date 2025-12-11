@@ -3,10 +3,10 @@ export default function CTA() {
     <section id="pricing" className="py-20 px-4 sm:px-6 lg:px-8 bg-primary-600">
       <div className="max-w-4xl mx-auto text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-          Ready to Transform Your Business?
+          Ready to Optimize Your Inventory?
         </h2>
         <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
-          Join thousands of companies that trust ERP Pro to manage their operations. 
+          Join thousands of businesses that trust Inventory Pro to manage their stock. 
           Start your free trial today - no credit card required.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

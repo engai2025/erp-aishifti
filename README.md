@@ -1,6 +1,6 @@
-# ERP System Landing Page
+# Inventory Management System Landing Page
 
-A modern, responsive Next.js landing page for an ERP system built with TypeScript and Tailwind CSS.
+A modern, responsive Next.js landing page for an inventory management system built with TypeScript and Tailwind CSS.
 
 ## Features
 

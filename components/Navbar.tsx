@@ -11,7 +11,7 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
             <div className="flex-shrink-0">
-              <h1 className="text-2xl font-bold text-primary-600">ERP Pro</h1>
+              <h1 className="text-2xl font-bold text-primary-600">Inventory Pro</h1>
             </div>
           </div>
           

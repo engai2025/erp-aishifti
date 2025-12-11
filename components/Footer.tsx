@@ -4,9 +4,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div>
-            <h3 className="text-2xl font-bold text-white mb-4">ERP Pro</h3>
+            <h3 className="text-2xl font-bold text-white mb-4">Inventory Pro</h3>
             <p className="text-sm">
-              Streamline your business operations with our comprehensive ERP solution.
+              Take control of your inventory with our comprehensive stock management solution.
             </p>
           </div>
           <div>
@@ -38,7 +38,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t border-gray-800 pt-8 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} ERP Pro. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Inventory Pro. All rights reserved.</p>
         </div>
       </div>
     </footer>

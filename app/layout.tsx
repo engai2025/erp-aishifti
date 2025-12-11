@@ -5,8 +5,8 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'ERP System - Streamline Your Business Operations',
-  description: 'Comprehensive ERP solution to manage your business operations efficiently',
+  title: 'Inventory Management System - Track & Optimize Your Stock',
+  description: 'Comprehensive inventory management solution to track, manage, and optimize your stock levels efficiently',
 }
 
 export default function RootLayout({

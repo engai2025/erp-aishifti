@@ -1,28 +1,28 @@
 export default function Benefits() {
   const benefits = [
     {
-      title: 'Increased Efficiency',
-      description: 'Automate repetitive tasks and streamline workflows to save time and reduce errors.',
+      title: 'Prevent Stockouts',
+      description: 'Never run out of stock with automated alerts and intelligent reorder point management.',
     },
     {
-      title: 'Better Decision Making',
-      description: 'Access real-time data and insights to make informed business decisions quickly.',
+      title: 'Reduce Overstock',
+      description: 'Optimize inventory levels to minimize carrying costs and reduce waste from excess stock.',
     },
     {
-      title: 'Cost Reduction',
-      description: 'Reduce operational costs by eliminating redundant processes and optimizing resources.',
+      title: 'Save Time',
+      description: 'Automate inventory tracking and reporting to free up time for strategic business activities.',
     },
     {
-      title: 'Scalability',
-      description: 'Grow your business without worrying about outgrowing your ERP system.',
+      title: 'Improve Accuracy',
+      description: 'Eliminate manual errors with real-time tracking and automated stock count processes.',
     },
     {
-      title: 'Integration',
-      description: 'Seamlessly integrate with your existing tools and third-party applications.',
+      title: 'Better Forecasting',
+      description: 'Use historical data and analytics to predict demand and optimize inventory planning.',
     },
     {
-      title: 'Mobile Access',
-      description: 'Manage your business on the go with our responsive mobile-friendly interface.',
+      title: 'Multi-Channel Sync',
+      description: 'Synchronize inventory across online stores, physical locations, and marketplaces in real-time.',
     },
   ]
 
@@ -31,10 +31,10 @@ export default function Benefits() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-            Why Choose ERP Pro?
+            Why Choose Inventory Pro?
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Transform your business operations and achieve better results
+            Optimize your inventory management and reduce costs while improving customer satisfaction
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
